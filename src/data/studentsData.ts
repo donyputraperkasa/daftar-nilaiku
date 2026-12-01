@@ -31,7 +31,7 @@ export const CLASSES_DATA: ClassData[] = [
       createSiswa('8-01', 1, 'Cisca', 'P', [100, 85, 75, 90, 90, 88, 80, 85, _]),
       createSiswa('8-02', 2, 'Adrian', 'L', [100, 60, 70, 70, 78, 65, 90, 90, _]),
       createSiswa('8-03', 3, 'Abeng', 'L', [90, 80, 70, 70, 78, 17, 50, _, _]),
-      createSiswa('8-04', 4, 'Nadine', 'P', [100, 85, 100, 100, 100, 96, 80, _, _]),
+      createSiswa('8-04', 4, 'Nadine', 'P', [100, 85, 100, 100, 100, 96, 80, 100, _]),
     ],
   },
   {
