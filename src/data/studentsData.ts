@@ -28,8 +28,8 @@ export const CLASSES_DATA: ClassData[] = [
     jumlahSiswa: 4,
     siswa: [
       //                                    [  K1,  T1, UH1,   K2,  T2, UH2,   K3,  T3, UH3 ]
-      createSiswa('8-01', 1, 'Cisca', 'P', [100, 85, 75, 90, 90, 88, 80, _, _]),
-      createSiswa('8-02', 2, 'Adrian', 'L', [100, 60, 70, 70, 78, 65, 90, _, _]),
+      createSiswa('8-01', 1, 'Cisca', 'P', [100, 85, 75, 90, 90, 88, 80, 85, _]),
+      createSiswa('8-02', 2, 'Adrian', 'L', [100, 60, 70, 70, 78, 65, 90, 90, _]),
       createSiswa('8-03', 3, 'Abeng', 'L', [90, 80, 70, 70, 78, 17, 50, _, _]),
       createSiswa('8-04', 4, 'Nadine', 'P', [100, 85, 100, 100, 100, 96, 80, _, _]),
     ],
@@ -42,10 +42,10 @@ export const CLASSES_DATA: ClassData[] = [
     siswa: [
       //                                   [  K1,  T1, UH1,   K2,  T2, UH2,   K3,  T3, UH3 ]
       createSiswa('9-01', 1, 'Bimo', 'L', [85, 80, 100, 100, 100, 94, 100, _, _]),
-      createSiswa('9-02', 2, 'Derry', 'L', [80, 75, 78, 80, 80, 77, 50, _, _]),
-      createSiswa('9-03', 3, 'Eca', 'P', [80, 80, 80, 55, 65, 70, 0, _, _]),
-      createSiswa('9-04', 4, 'Fajar', 'L', [90, 88, 100, 80, 85, 80, 100, _, _]),
-      createSiswa('9-05', 5, 'Ugra', 'L', [_, 75, 80, 80, 80, 77, 50, _, _]),
+      createSiswa('9-02', 2, 'Derry', 'L', [80, 75, 78, 80, 80, 77, 50, 100, _]),
+      createSiswa('9-03', 3, 'Eca', 'P', [80, 80, 80, 55, 65, 70, 0, 100, _]),
+      createSiswa('9-04', 4, 'Fajar', 'L', [90, 88, 100, 80, 85, 80, 100, 100, _]),
+      createSiswa('9-05', 5, 'Ugra', 'L', [_, 75, 80, 80, 80, 77, 50, 100, _]),
     ],
   },
 ];
