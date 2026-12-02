@@ -18,7 +18,7 @@ export const CLASSES_DATA: ClassData[] = [
     jumlahSiswa: 2,
     siswa: [
       //                                   [  K1,  T1, UH1,   K2,  T2, UH2,   K3,  T3, UH3 ]
-      createSiswa('7-01', 1, 'Febi', 'P', [80, 70, 78, 70, 70, 75, 80, 100, _]),
+      createSiswa('7-01', 1, 'Febi', 'P', [80, 70, 78, 70, 70, 75, 80, 100, 75]),
     ],
   },
   {
@@ -28,10 +28,10 @@ export const CLASSES_DATA: ClassData[] = [
     jumlahSiswa: 4,
     siswa: [
       //                                    [  K1,  T1, UH1,   K2,  T2, UH2,   K3,  T3, UH3 ]
-      createSiswa('8-01', 1, 'Cisca', 'P', [100, 85, 75, 90, 90, 88, 80, 85, _]),
+      createSiswa('8-01', 1, 'Cisca', 'P', [100, 85, 75, 90, 90, 88, 80, 85, 81]),
       createSiswa('8-02', 2, 'Adrian', 'L', [100, 60, 70, 70, 78, 65, 90, 90, _]),
       createSiswa('8-03', 3, 'Abeng', 'L', [90, 80, 70, 70, 78, 17, 50, _, _]),
-      createSiswa('8-04', 4, 'Nadine', 'P', [100, 85, 100, 100, 100, 96, 80, 100, _]),
+      createSiswa('8-04', 4, 'Nadine', 'P', [100, 85, 100, 100, 100, 96, 80, 100, 94]),
     ],
   },
   {
